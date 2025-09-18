@@ -1,0 +1,93 @@
+body {
+  font-family: 'Orbitron', sans-serif;
+  background-color: #0d0d0d;
+  color: #00ffcc;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  text-align: center;
+  padding: 15px;
+  background-color: #1a1a1a;
+  box-shadow: 0 0 10px #00ffcc33;
+}
+
+.navbar a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #00bfa6;
+  font-weight: 700;
+}
+
+.navbar a:hover {
+  color: #00ffd5;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+h1, h2 {
+  color: #00ffd5;
+}
+
+section {
+  padding: 40px 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #1a1a1a;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #00ffcc33;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px #00ffd5aa;
+}
+
+.card h3 {
+  color: #00ffd5;
+}
+
+.card p {
+  color: #cccccc;
+}
+
+ul {
+  list-style-type: "✔️ ";
+  padding-left: 20px;
+  color: #cccccc;
+}
+
+@font-face {
+  font-family: 'Orbitron';
+  src: url('fonts/orbitron.light.ttf') format('truetype');
+  font-weight: 300;
+}
+@font-face {
+  font-family: 'Orbitron';
+  src: url('fonts/orbitron.medium.ttf') format('truetype');
+  font-weight: 500;
+}
+@font-face {
+  font-family: 'Orbitron';
+  src: url('fonts/orbitron.bold.ttf') format('truetype');
+  font-weight: 700;
+}
+@font-face {
+  font-family: 'Orbitron';
+  src: url('fonts/orbitron.black.ttf') format('truetype');
+  font-weight: 900;
+}
